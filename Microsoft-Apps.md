@@ -4,7 +4,8 @@ The WPF app is the receptionist app, which allows the receptionist to see patien
 
 Both WPF and the UWP get the data from the database in Azure, using the web app; the ServerUrl in file [src\MyHealth.Client.Core\AppSettings.cs] (https://github.com/Microsoft/HealthClinic.biz/blob/master/src/MyHealth.Client.Core/AppSettings.cs) needs to be set to the value of your URL. For testing, the WPF application can get the data locally.
 
-1. To get data from the database that is created locally: run the ASP.NET application in localhost (see the instructions above for running the web site). Set the ServerUrl value in AppSettings.cs to the local host: 
+1. To get data from the database that is created locally: run the ASP.NET application in localhost (see the instructions above for running the web site). Set the ServerUrl value in AppSettings.cs to the local host.  
+Example: 
 ```csharp
  public static string ServerlUrl = "http://localhost:34393/";
 ```
