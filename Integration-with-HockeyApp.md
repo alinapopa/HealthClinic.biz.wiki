@@ -4,3 +4,4 @@ The Xamarin.iOS application in the HealthClinic.biz sample uses the [HockeyApp S
 
 To use  this application with HockeyApp:  
 Create a HockeyApp account at http://hockeyapp.net, check the box "I'm a developer". After creating the account, click on "New App" and you will be able to upload a build. For the iOS application, you will need to create an .ipa package.
+To create the .ipa package: Open the Project Properties of the iOS project, select "iOS IPA Options" and select Ad-Hoc from the Configurations dropdown list. Check the box "Build Ad-Hoc IPA". Pair with the Mac and build the project. Look for the .ipa file in the Bin directory, and upload the file to the HockeyApp.
