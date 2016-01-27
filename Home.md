@@ -1,7 +1,8 @@
 ### Welcome to the HealthClinic.biz wiki!
 
 # Setup and run instructions #
-[**Public and private websites:**](https://github.com/alinapopa/HealthClinic.biz/wiki/Web-App)
+* [**Public and private websites:**](https://github.com/alinapopa/HealthClinic.biz/wiki/Web-App)
+* **Microsoft Apps (WPF, UWP)**
 
 **Integration with Office 365**
 
