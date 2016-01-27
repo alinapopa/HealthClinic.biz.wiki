@@ -1,1 +1,1 @@
-# Welcome to the HealthClinic.biz wiki!# 
+### Welcome to the HealthClinic.biz wiki!
