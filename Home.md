@@ -2,13 +2,18 @@
 
 # Setup and run instructions #
 * [**Public and private websites**](https://github.com/alinapopa/HealthClinic.biz/wiki/Web-App)
-* [**Microsoft Apps (WPF, UWP)**]()
+* [**Microsoft apps (WPF, UWP)**](https://github.com/alinapopa/HealthClinic.biz/wiki/Microsoft-Apps)
+* [**Xamarin app**](https://github.com/alinapopa/HealthClinic.biz/wiki/Microsoft-Apps)
+* [**Integration with HockeyApp**](https://github.com/alinapopa/HealthClinic.biz/wiki/Microsoft-Apps)
+* [**Integration with Office 365**](https://github.com/alinapopa/HealthClinic.biz/wiki/Microsoft-Apps)
+* [**Cordova app**](https://github.com/alinapopa/HealthClinic.biz/wiki/Microsoft-Apps)
+
 
 **Integration with Office 365**
 
 The Office 365 integration allows the patient to find available appointment spots in the doctor's Office 365 calendar; when a new appointment is created from the patient app, it will appear in both the patient's calendar and in the doctor's calendar. This is done using [Microsoft Graph API](http://graph.microsoft.io/). You can watch an introduction to Microsoft Graph API in this Connect(); [video] (https://channel9.msdn.com/Events/Visual-Studio/Connect-event-2015/301).
 
-The web app can access all doctors' Office 365 calendars. The patient app (iOS and Android Xamarin apps; the UWP patient app is not integrated with Office 365) can access the patient Office 365 calendar. The patient app gets the doctor availability info from the web app. When a new appointment is created, the patient app updates the patient calendar, and the web app updates the doctor's calendar.
+The web app can access all doctors' Office 365 calendars. The patient app (iOS and Android Xamarin apps; the UWP patient app in this sample is not integrated with Office 365) can access the patient Office 365 calendar. The patient app gets the doctor availability info from the web app. When a new appointment is created, the patient app updates the patient calendar, and the web app updates the doctor's calendar.
 
 To set up the integration with Office 365, the web app (ASP.NET app) must be added to Azure Active Directory through the Azure Portal and authorizations configured; the mobile apps (iOS and Android app) must be registered to Active Directory at https://apps.dev.microsoft.com.
 Use the Azure Portal to [register the web application] (https://azure.microsoft.com/en-us/documentation/articles/mobile-services-how-to-register-active-directory-authentication/#registering-your-app) in Azure Active Directory under your Organization. From Azure Portal, configure the application's permissions: go to _Configure_ tab, then _Permissions to other applications_ > _Add Application_ > _Microsoft Graph_. Under _Application Permissions_ check _Read calendars in all mailboxes_.
