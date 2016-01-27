@@ -7,7 +7,7 @@
 * [**Integration with HockeyApp**](https://github.com/alinapopa/HealthClinic.biz/wiki/Integration-with-HockeyApp)
 * [**Integration with Office 365**](https://github.com/alinapopa/HealthClinic.biz/wiki/Integration-with-Office-365)
 * [**Cordova app**](https://github.com/alinapopa/HealthClinic.biz/wiki/Cordova-App)
-* [**Deployment**](https://github.com/alinapopa/HealthClinic.biz/wiki/Cordova-App)
+* [**Deployment**](https://github.com/alinapopa/HealthClinic.biz/wiki/Deployment)
 
 
 
