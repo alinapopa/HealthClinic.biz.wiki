@@ -1,5 +1,6 @@
 
-### Setup and run instructions for samples in HealthClinic.biz ###
+### Setup and run instructions for samples in HealthClinic.biz ###   
+
 * [**Public and private websites**](https://github.com/alinapopa/HealthClinic.biz/wiki/Web-App)
 * [**Microsoft apps (WPF, UWP)**](https://github.com/alinapopa/HealthClinic.biz/wiki/Microsoft-Apps)
 * [**Xamarin app**](https://github.com/alinapopa/HealthClinic.biz/wiki/Xamarin-App)
