@@ -16,3 +16,6 @@ To run on Windows Phone emulator, set "Solution Platform" to Windows Phone, then
 
 The application will look like below:  
 ![![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Cordova/wp.png)  
+
+To run on iOS simulator: 
+* The Mac needs to have [XCode](https://developer.apple.com/xcode/download/) installed. 
