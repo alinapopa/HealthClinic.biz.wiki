@@ -19,3 +19,4 @@ The application will look like below:
 
 To be able to build the Cordova app for iOS, the Mac needs to have Node.js, XCode and the VS Remote Agent installed. Visual Studio connects to the remote agent on the Mac to build the application. Detailed instructions for set up and run are at https://taco.visualstudio.com/en-us/docs/ios-guide/. 
 
+The Doctor app uses Bing Maps API's. In order to get this part of the application working, you must have a Bing Maps key, which needs to be added in file [src\MyHealth.Client.Cordova\content\app\modules\shared\services\configService.ts](https://github.com/Microsoft/HealthClinic.biz/blob/master/src/MyHealth.Client.Cordova/content/app/modules/shared/services/configService.ts). 
