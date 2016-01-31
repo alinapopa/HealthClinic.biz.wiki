@@ -1,4 +1,3 @@
-### Welcome to the HealthClinic.biz wiki!
 
 ### Setup and run instructions for samples in HealthClinic.biz ###
 * [**Public and private websites**](https://github.com/alinapopa/HealthClinic.biz/wiki/Web-App)
