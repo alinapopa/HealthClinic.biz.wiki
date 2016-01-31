@@ -17,5 +17,5 @@ To run on Windows Phone emulator, set "Solution Platform" to Windows Phone, then
 The application will look like below:  
 ![![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Cordova/wp.png)  
 
-To run on iOS simulator: 
-* The Mac needs to have [XCode](https://developer.apple.com/xcode/download/) installed. 
+To be able to build the Cordova app for iOS, the Mac needs to have Node.js, XCode and the VS Remote Agent installed. Visual Studio connects to the remote agent on the Mac to build the application. Detailed instructions for set up and run are at https://taco.visualstudio.com/en-us/docs/ios-guide/. 
+
