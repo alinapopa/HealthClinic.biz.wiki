@@ -1,4 +1,4 @@
-1. Open 10_Demos_Deployment.sln solution.  
+1. Open 10_Demos_Deployment.sln solution.  Note: if Visual Studio cannot open the project, make sure [Microsoft Azure SDK](http://go.microsoft.com/fwlink/?LinkId=617168) is installed.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image1.png)
 
 2. Click on Deploy>New Deployment. 
