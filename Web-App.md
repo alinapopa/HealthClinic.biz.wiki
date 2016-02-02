@@ -1,3 +1,5 @@
+There are two web apps in this set of samples. The first one is in 01_Demos_ASPNET5. It contains the public and private websites, also it provides the web API's for access to data stored in a database. The second one is a mobile service, 06_Demos_MobileApp.sln, which is the backend for the Cordova mobile app.
+
 **Public and private websites:**
 
 Open solution 01_Demos_ASPNET5. Set MyHealth.Web project as startup project and run. The application will start running locally on IISExpress.
@@ -17,3 +19,7 @@ Server=<your db server>.database.windows.net;Database=<db name>;User Id=<user id
 ```
 
 You can use SQL Server 2014 Management Studio to examine the database you have created, see the following [instructions] (https://azure.microsoft.com/en-us/documentation/articles/sql-database-manage-azure-ssms/).
+
+**Mobile service:**
+
+Open solution 06_Demos_MobileApp.sln in Visual Studio, build and run. For deployment instructions, see the [Deployment](https://github.com/Microsoft/HealthClinic.biz/wiki/Deployment) page.
