@@ -11,7 +11,7 @@
 5. Click on “deploy”.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image5.png) 
 
-6. After completing the task, all the resources will be created inside the selected Resource Group.  
+6. After completing the task, all the resources will be created inside the selected Resource Group. Sign in into the [Azure Portal](https://ms.portal.azure.com/), click on "Resource Groups"   
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image6.png)
 
 7. Open the 01_Demos_ASPNET5.sln solution to deploy the backend services.  
