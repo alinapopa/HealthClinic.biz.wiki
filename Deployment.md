@@ -1,10 +1,10 @@
-1. Open 10_Demos_Deployment.sln solution.  Note: if you get an error saying that Visual Studio cannot open that type of project, make sure [Microsoft Azure SDK](http://go.microsoft.com/fwlink/?LinkId=617168) is installed.  
+1. Start Visual Studio as Administrator, then open 10_Demos_Deployment.sln solution.  Note: if you get an error saying that Visual Studio cannot open that type of project, make sure [Microsoft Azure SDK](http://go.microsoft.com/fwlink/?LinkId=617168) is installed.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image1.png)
 
 2. Click on Deploy>New Deployment. 
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image2.png) 
 
-3. Connect to the Azure Subscription.  
+3. You will be prompted to connect to the Azure Subscription.  
 4. Create a new Resource Group to contain all the backend services. The name must be unique in the selected subscription.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image4.png)
 
