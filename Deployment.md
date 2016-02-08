@@ -1,17 +1,17 @@
 1. Start Visual Studio as Administrator, then open 10_Demos_Deployment.sln solution.  Note: if you get an error saying that Visual Studio cannot open that type of project, make sure [Microsoft Azure SDK](https://azure.microsoft.com/en-us/downloads/) is installed.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image1.png)
 
-2. Click on Deploy>New Deployment. 
+2. Right click on MyHealth project. Click on Deploy>New Deployment. 
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image2.png) 
 
-3. You will be prompted to connect to the Azure Subscription.  
+3. You will be prompted to connect to your Azure Subscription.  
 4. Create a new Resource Group to contain all the backend services. The name must be unique in the selected subscription.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image4.png)
 
-5. Click on “deploy”.  
+5. Click on “Deploy” (make sure Visual Studio runs as administrator, otherwise the deploy script will fail).
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image5.png) 
 
-6. After completing the task, all the resources will be created inside the selected Resource Group. Sign in into the [Azure Portal](https://ms.portal.azure.com/), click on "Resource Groups"   
+6. After completing the task, all the resources will be created inside the selected Resource Group. Sign in into the [Azure Portal](https://ms.portal.azure.com/), click on "Resource Groups", click on the Resource Group that was just created. Under "Summary", you will see all the resources created.    
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image6.png)
 
 7. Open the 01_Demos_ASPNET5.sln solution to deploy the backend services.  
@@ -20,7 +20,7 @@
 8. In the appsettings.json files it´s possible to change the default credentials that are needed to connect to the private web site.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image8.png)
 
-9. Select MyHealth.Web project and click on “publish”.  
+9. Make sure packages are restored. Select MyHealth.Web project and click on “publish”.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image9.png)
 
 10. Select the right Azure Subscription and navigate to the Azure WebApp created in the first steps.  
