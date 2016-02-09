@@ -20,10 +20,10 @@
 8. In the appsettings.json files it´s possible to change the default credentials that are needed to connect to the private web site.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image8.png)
 
-9. Make sure packages are restored. Select MyHealth.Web project and click on “publish”.  
+9. Make sure packages for the solution are restored, and that MyHealth.Web project builds successfully. Select MyHealth.Web project and click on “publish”. Select "Microsoft Azure App Service" as publish target. 
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image9.png)
 
-10. Select the right Azure Subscription and navigate to the Azure WebApp created in the first steps.  
+10. Select the right Azure Subscription and navigate to the Azure WebApp created in the first steps. Select the website.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image10.png)
 
 11. Click on “Ok”.  
@@ -39,7 +39,7 @@
 15. Click on “private area” and use the credentials stored in the settings file to access to this area.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image15.png)
 
-16. Open the 06_Demos_MobileApp.sln solution to the deploy the MobileApp backend.  
+16. Open the 06_Demos_MobileApp.sln solution to deploy the MobileApp backend.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Deployment/image16.png)
 
 17. Click on “Publish” and choose the mobileapp service.  
