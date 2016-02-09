@@ -4,7 +4,7 @@ The "Doctor" mobile app is written using Visual Studio Tools for Apache Cordova.
 
 Open solution 05_Demos_Cordova in Visual Studio. If the "Dependencies" folder in Solution Explorer shows "Not installed", right click on Dependencies > Restore Packages.  
 
-Run the default Gulp task: open Task Runner Explorer in Visual Studio, and you will see the list of tasks.  
+Run the default Gulp task: open the Task Runner Explorer tab in Visual Studio, and you will see the list of tasks.  
 ![](https://github.com/alinapopa/Images/blob/master/HealthClinicWiki/Cordova/defaulttask.png)  
 
 Right-click the "default" task then click on "Run". Build the solution.  
