@@ -10,6 +10,7 @@ Run the default Gulp task: open the Task Runner Explorer window in Visual Studio
 Right-click the "default" task then click on "Run". Build the solution.  
 
 The "API_URL" and "GATEWAY_URL" values in file [src\MyHealth.Client.Cordova\content\app\modules\shared\services\configService.ts](https://github.com/Microsoft/HealthClinic.biz/blob/master/src/MyHealth.Client.Cordova/content/app/modules/shared/services/configService.ts) need to be set to the URL's obtained from deploying the Azure mobile app service (see the [Deployment](https://github.com/Microsoft/HealthClinic.biz/wiki/Deployment) section).  
+
 The Doctor app uses Bing Maps API's. In order to get this part of the application working, you must [get a Bing Maps key](https://msdn.microsoft.com/en-us/library/ff428642.aspx), which needs to be added in file [src\MyHealth.Client.Cordova\content\app\modules\shared\services\configService.ts](https://github.com/Microsoft/HealthClinic.biz/blob/master/src/MyHealth.Client.Cordova/content/app/modules/shared/services/configService.ts). 
 
 To run the Cordova application on Android emulator: set "Solution Platform" to Android, then choose VS Emulator.  
